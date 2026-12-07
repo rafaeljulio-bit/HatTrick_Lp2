@@ -1,0 +1,119 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: Equipes
+meta:
+  id: wrk_ddca4f9f9c0d4bc6ae6c234aae51446f
+  created: 1796664140711
+  modified: 1796664140711
+  description: ""
+collection:
+  - url: http://localhost:8081/equipes
+    name: Cadastrar Equipe
+    meta:
+      id: req_5f714db9704d4e8a922072705300cea1
+      created: 1796661599801
+      modified: 1796663891245
+      isPrivate: false
+      description: ""
+      sortKey: -1796661599801
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+            "nome": "aisvfas",
+            "cidade": "11111111",
+            "responsavel": "safasasc",
+            "campeonatoId": 2
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8081/equipes
+    name: Listar Equipes
+    meta:
+      id: req_5fd98395fa5f4f5e91eef76e3d801780
+      created: 1796661709208
+      modified: 1796661756808
+      isPrivate: false
+      description: ""
+      sortKey: -1796661709208
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8081/equipes
+    name: Alterar Equipes
+    meta:
+      id: req_011f17893abe46b9afd5dab737cf6d38
+      created: 1796661762639
+      modified: 1796662291422
+      isPrivate: false
+      description: ""
+      sortKey: -1796661762639
+    method: PUT
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	"id": 1, 
+        	"nome": "Bomba FC",
+        	 "cidade": "Muzambinho",
+        	 "responsavel": "Pedro Oliveira",
+        	 "campeonatoId": 2
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8081/equipes/4
+    name: Deletar equipes
+    meta:
+      id: req_1655d791c02f4d42bdd58873b9dc8c02
+      created: 1796662089664
+      modified: 1796663936992
+      isPrivate: false
+      description: ""
+      sortKey: -1796662089664
+    method: DELETE
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_bfd04c692bd6441b9172e03f0137647f
+    created: 1796661590117
+    modified: 1796661590117
+environments:
+  name: Base Environment
+  meta:
+    id: env_eda2dd7494b140519a7a896a3997feba
+    created: 1796661590112
+    modified: 1796661590112
+    isPrivate: false

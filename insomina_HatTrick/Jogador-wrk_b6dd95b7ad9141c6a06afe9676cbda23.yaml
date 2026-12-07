@@ -1,0 +1,119 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: Jogador
+meta:
+  id: wrk_b6dd95b7ad9141c6a06afe9676cbda23
+  created: 1796662368321
+  modified: 1796662368321
+  description: ""
+collection:
+  - url: http://localhost:8081/jogadores
+    name: Cadastrar Jogadores
+    meta:
+      id: req_440c1c101dc24b088f489ff3062b25a4
+      created: 1796662373254
+      modified: 1796663463587
+      isPrivate: false
+      description: ""
+      sortKey: -1796662373254
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+            "nome": "Luiz Paulo",
+            "dataNascimento": "2004-12-10",
+            "posicao": "Zagueiro",
+            "equipeId": 2
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8081/jogadores/2
+    name: Deletar Jogadores
+    meta:
+      id: req_dfc04cabd35b49beb97e5b75a9e49f85
+      created: 1796662420630
+      modified: 1796663547250
+      isPrivate: false
+      description: ""
+      sortKey: -1796662420630
+    method: DELETE
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8081/jogadores
+    name: Listar Jogadores
+    meta:
+      id: req_1a12f895fab6495e824b8c36a050f931
+      created: 1796662492462
+      modified: 1796662520187
+      isPrivate: false
+      description: ""
+      sortKey: -1796662492462
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8081/jogadores
+    name: Alterar Jogadores
+    meta:
+      id: req_905fd64b180c4af6800b798be4c64dd0
+      created: 1796662526504
+      modified: 1796663527908
+      isPrivate: false
+      description: ""
+      sortKey: -1796662526504
+    method: PUT
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	  "id": 2,
+            "nome": "Luiz Castro",
+            "dataNascimento": "2004-05-15",
+            "posicao": "Atacante",
+            "equipeId": 3
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_225d782f4b92d84f96290fb1cdf1b38d276b5ea6
+    created: 1796662368348
+    modified: 1796662368348
+environments:
+  name: Base Environment
+  meta:
+    id: env_225d782f4b92d84f96290fb1cdf1b38d276b5ea6
+    created: 1796662368326
+    modified: 1796662368326
+    isPrivate: false

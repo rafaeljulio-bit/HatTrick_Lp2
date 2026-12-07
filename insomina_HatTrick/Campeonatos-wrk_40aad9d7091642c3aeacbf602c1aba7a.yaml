@@ -1,0 +1,121 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: Campeonatos
+meta:
+  id: wrk_40aad9d7091642c3aeacbf602c1aba7a
+  created: 1796661232915
+  modified: 1796661232915
+  description: ""
+collection:
+  - url: http://localhost:8081/campeonatos
+    name: Cadastrar campeonatos
+    meta:
+      id: req_8e98c659d3744c7eac417cd51262e027
+      created: 1796661240942
+      modified: 1796663601028
+      isPrivate: false
+      description: ""
+      sortKey: -1796661240942
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+            "nome": "Bola & Viola",
+            "descricao": "Campeonato de Futebol",
+            "dataInicio": "2026-12-07",
+            "dataFim": "2026-12-15",
+            "modalidadeId": 2
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8081/campeonatos
+    name: Listar campeonatos
+    meta:
+      id: req_c741e568b2d6404b95c16fac26ebe86a
+      created: 1796661310986
+      modified: 1796661366138
+      isPrivate: false
+      description: ""
+      sortKey: -1796661310986
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8081/campeonatos
+    name: Alterar Campeonatos
+    meta:
+      id: req_4cc7e880c43446c39d10fda63439a6ef
+      created: 1796661372226
+      modified: 1796663656367
+      isPrivate: false
+      description: ""
+      sortKey: -1796661372226
+    method: PUT
+    body:
+      mimeType: application/json
+      text: |-
+        {
+            "id": 2,
+            "nome": "Campeonato XXX 2026",
+            "descricao": "Campeonato municipal de futebol de campo",
+            "dataInicio": "2026-12-10",
+            "dataFim": "2026-12-22",
+            "modalidadeId": 2
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8081/campeonatos/4
+    name: New Request
+    meta:
+      id: req_9ac267efcfd049949ebdbccb67bef5b6
+      created: 1796661474260
+      modified: 1796663772431
+      isPrivate: false
+      description: ""
+      sortKey: -1796661474260
+    method: DELETE
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_22f3c4e921d72b0b7e7c12222912a47ef2e08ccf
+    created: 1796661232921
+    modified: 1796661232921
+environments:
+  name: Base Environment
+  meta:
+    id: env_22f3c4e921d72b0b7e7c12222912a47ef2e08ccf
+    created: 1796661232918
+    modified: 1796661232918
+    isPrivate: false
